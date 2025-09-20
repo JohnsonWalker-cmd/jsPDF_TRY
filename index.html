@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trying jsPDF</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/3.0.2/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <h1>jsPDF Quick Project</h1>
+  <button type="button" id="download">Download PDF</button>
+
+  <script>
+    document.getElementById("download").addEventListener("click" , ()=>{
+      const {jsPDF} = window.jspdf;
+
+      const doc = new jsPDF();
+
+      doc.text("Hello Walker" , 20,20)
+      doc.save("quick-demo.pdf")
+    });
+  </script>
+</body>
+</html>
